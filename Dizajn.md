@@ -1,0 +1,1 @@
+Dizajn aplikacije moguce je videti na [FIGMA](https://www.figma.com/file/xsylKDPrSBDOQEWBHznOtM/Untitled?node-id=0%3A1&t=o0EYbtEhersih4R9-0) linku
