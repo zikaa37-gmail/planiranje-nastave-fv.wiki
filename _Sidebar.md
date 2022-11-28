@@ -6,5 +6,5 @@
 * [Backtend](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Backend-dokumentacija)
 * [Dizajn](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Dizajn)
 * [Modeli](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Modeli)
-* [Metode](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Pomocne-Metode)
+* [Pomocne metode](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Pomocne-Metode)
 * [Recniik](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Recnik)
