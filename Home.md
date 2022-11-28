@@ -67,3 +67,21 @@ Registrovani korisnici ce imati mogucnost da popune svoj profil podacima koji ni
 **Besplatni sadrzaji**
 Na dashboard-u treba da postoji prostor (link) koji ce ulogovanim korisnicima sa popunjenim profilom omoguciti da otvore besplatno dostupne sadrzaje u pdf formatu. Pre toga treba dobiti potpisanu pisanu saglasnost od autora
 
+**Korisnici**
+tbd
+
+**Postavljanje i azuriranje aplikacije**
+tbd
+
+**Uredjaji na kojima ce moci da se koristi aplikacija**
+tbd
+
+**Komunikacija u timu i komunikacija sa korisnicima**
+tbd
+
+**Obuka korisnika**
+tbd
+
+**Nivoi pristupa**
+User management ce se koristiti za sve aplikacije. Jedan korsnik ce imati odredjena prava za svaku aplikaciju koja bude na portalu. To prakticno znaci da ce jedan korisnik biti administrator za jednu aplikaciju, a 'samo' korisnik za neku drugu aplikaciju. Nivo pristupa dolazice preko tokena koji ce generisati BE deo aplikacije, tako da korisnike necemo opterecivati suvisnim detaljima.
+
