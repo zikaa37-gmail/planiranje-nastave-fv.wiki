@@ -16,6 +16,7 @@ export interface MonthlyOperationalPlan {
 ```
 
 **Plan pojedinacnog casa**
+```javascript
 export interface Unit {
   id: string | number;
   name: string;
@@ -26,28 +27,36 @@ export interface Unit {
   subjectType: string;
   active: boolean;
 }
+```
 
 **Korelacije sa drugim predmetima**
+```javascript
 export interface InterdisciplinaryConnection {
   id: string | number;
   caseConnection: CaseConnection[];
 }
+```
 
 **Pojedinacne veze unutar predmeta**
+```javascript
 export interface CaseConnection {
   case: Case;
   items: string[];
 }
+```
 
 **Ishodi**
+```javascript
 export interface Outcome extends CodeName {
   outcomeType: OutcomeType;
   items: string[]
 }
+```
 
 **Univerzalni interfejs**
+```javascript
 export interface CodeName {
   id: string | number;
   name: string;
 }
-
+```
