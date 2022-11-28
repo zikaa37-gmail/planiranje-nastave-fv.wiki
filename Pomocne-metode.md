@@ -14,7 +14,7 @@ getSubjects(): Subject[] {
 
 **Tip casa**
 ```javascript
-  getAreaTypes(): CodeName[] { //SubjectType
+  getSubjectTypes(): CodeName[] {
     return [
       { id: 1, name: 'Obucavanje' },
       { id: 2, name: 'Uvezbavanje' },
@@ -22,7 +22,7 @@ getSubjects(): Subject[] {
     ]
   }
 
-  getUnitPhases(): CodeName[] { // UnitPhase
+  getUnitPhases(): CodeName[] {
     return [
       { id: 1, name: 'Uvodna' },
       { id: 2, name: 'Pripremna' },
@@ -34,7 +34,7 @@ getSubjects(): Subject[] {
 
 **Predmeti (ostali)**
 ```javascript
-  getCases(): CodeName[] { // Case
+  getCases(): CodeName[] {
     return [
       { id: 1, name: 'Matematika' },
       { id: 2, name: 'Srpski jezik' },
@@ -56,7 +56,7 @@ getSubjects(): Subject[] {
 
 **Nastavna sredstva**
 ```javascript
-  getTeachingAids(): CodeName[] { //TeachingAids
+  getTeachingAids(): CodeName[] {
     return [
       { id: 1, name: 'Kosarkaske lopte' },
       { id: 2, name: 'Rukometne lopte' },
@@ -79,22 +79,18 @@ getSubjects(): Subject[] {
       { id: 19, name: 'Palice' },
       { id: 20, name: 'Vijace' },
       { id: 21, name: 'Obruci' },
-      // { id: 22, name: 'Baloni' },
-      // { id: 23, name: 'Lastis' },
-      // { id: 24, name: 'Markeri' },
-      // { id: 25, name: 'Cunjevi' },
-      // { id: 26, name: 'Kosevi' },
-      // { id: 27, name: '' },
-      // { id: 28, name: '' },
-      // { id: 29, name: '' },
-      // { id: 30, name: '' },
+      { id: 22, name: 'Baloni' },
+      { id: 23, name: 'Lastis' },
+      { id: 24, name: 'Markeri' },
+      { id: 25, name: 'Cunjevi' },
+      { id: 26, name: 'Kosevi' },
     ].sort((a, b) => a.name.localeCompare(b.name));
   }
 ```
 
 **Metode rada**
 ```javascript
-  getTeachingMethods(): CodeName[] { //TeachingMethod
+  getTeachingMethods(): CodeName[] {
     return [
       { id: 1, name: 'Verbalna metoda' },
       { id: 2, name: 'Demonstracija - analiticka metoda' },
@@ -106,7 +102,7 @@ getSubjects(): Subject[] {
 
 **Oblici rada**
 ```javascript
-  getWorkForms(): CodeName[] { //WorkingForm
+  getWorkForms(): CodeName[] {
     return [
       { id: 1, name: 'Frontalni oblik rada' },
       { id: 2, name: 'Grupni oblik rada' },
@@ -118,7 +114,7 @@ getSubjects(): Subject[] {
 
 **Tipovi ishoda**
 ```javascript
-  getOutcomeTypes(): CodeName[] { //OutcomeType
+  getOutcomeTypes(): CodeName[] {
     return [
       { id: 1, name: 'Fizicke sposobnosti' },
       { id: 2, name: 'Motoricke vestine' },
