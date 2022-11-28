@@ -7,3 +7,9 @@ Pisane pripreme su obaveze za svakog nastavnika iz bilo kog predmeta, pa tako i 
 * metode rada
 * napomena
 
+Primer:
+Cas Kosarke (**nastavna jedinica / tema**) u 7. razredu (**razred**) bice obucavanje (**tip casa**) ucenika da izvedu dvokorak.
+Ocekujemo da ce na kraju casa (**ishodi**) ucenik biti u stanju da pravilno izvede dvokorak.
+Radicemo frontalno (**oblik rada**) i koristicemo verbalnu metodu, analiticku i sinteticku metodu demonstrtacije (**nastavne metode**).
+Koristicemo koseve i kosarkaske lopte i cunjeve (**Nastavna sredstva / rekviziti**).
+Napomena: Ucenici trebaju da imaju sto veci broj pokusaja, koristiti sve raspolozive koseve i po 2 lopte na jednom kosu. (**napomena**)
