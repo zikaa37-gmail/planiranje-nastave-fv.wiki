@@ -8,7 +8,7 @@ Pisane pripreme su obaveze za svakog nastavnika iz bilo kog predmeta, pa tako i 
 * napomena
 
 Primer:
-Cas _Kosarke_ (**nastavna oblast**) _u 7. razredu_ (**razred**) bice _obucavanje _(**tip casa**) ucenika da izvedu _dvokorak _(**nastavna jedinica / tema**).
+Cas _Kosarke_ (**nastavna oblast**) pod rednim brojem 4 (**redni broj casa**) _u 7. razredu_ (**razred**) bice _obucavanje _(**tip casa**) ucenika da izvedu _dvokorak _(**nastavna jedinica / tema**).
 _Ocekujemo da ce na kraju casa_ (**ishodi**) ucenik biti u stanju da pravilno izvede dvokorak.
 Radicemo _frontalno i grupno_ (**oblik rada**) i koristicemo _verbalnu metodu, analiticku i sinteticku metodu demonstrtacije_ (**nastavne metode**).
 Koristicemo _koseve i kosarkaske lopte i cunjeve_ (**Nastavna sredstva / rekviziti**).
