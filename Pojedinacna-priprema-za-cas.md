@@ -9,7 +9,7 @@ Pisane pripreme su obaveze za svakog nastavnika iz bilo kog predmeta, pa tako i 
 
 Primer:
 Cas _Kosarke_ (**nastavna oblast**) _u 7. razredu_ (**razred**) bice _obucavanje _(**tip casa**) ucenika da izvedu _dvokorak _(**nastavna jedinica / tema**).
-Ocekujemo da ce na kraju casa (**ishodi**) ucenik biti u stanju da pravilno izvede dvokorak.
-Radicemo frontalno (**oblik rada**) i koristicemo verbalnu metodu, analiticku i sinteticku metodu demonstrtacije (**nastavne metode**).
-Koristicemo koseve i kosarkaske lopte i cunjeve (**Nastavna sredstva / rekviziti**).
-Napomena: Ucenici trebaju da imaju sto veci broj pokusaja, koristiti sve raspolozive koseve i po 2 lopte na jednom kosu. (**napomena**)
+_Ocekujemo da ce na kraju casa_ (**ishodi**) ucenik biti u stanju da pravilno izvede dvokorak.
+Radicemo _frontalno _(**oblik rada**) i koristicemo _verbalnu metodu, analiticku i sinteticku metodu demonstrtacije_ (**nastavne metode**).
+Koristicemo _koseve i kosarkaske lopte i cunjeve_ (**Nastavna sredstva / rekviziti**).
+_Napomena_: Ucenici trebaju da imaju sto veci broj pokusaja, koristiti sve raspolozive koseve i po 2 lopte na jednom kosu. (**napomena**)
