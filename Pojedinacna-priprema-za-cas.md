@@ -1,4 +1,4 @@
-Pisane pripreme su obaveze za svakog nastavnika iz bilo kog predmeta, pa tako i za nastavnike fizičkog i zdravstvenog vaspitanja. One se pišu u relativno slobodnoj formi, a kada se kaže u relativno slobodnoj formi, pre svega, misli se na to da ne po- stoji propisan obrazac za izradu ovih priprema. Ipak, postoje neki obavezni elementi (informacije o času) koje svaka pisana priprema treba da sadrži. Ti elementi su sledeći:
+Pisane pripreme su obaveze za svakog nastavnika iz bilo kog predmeta, pa tako i za nastavnike fizičkog i zdravstvenog vaspitanja. One se pišu u relativno slobodnoj formi, a kada se kaže u relativno slobodnoj formi, pre svega, misli se na to da ne postoji propisan obrazac za izradu ovih priprema. Ipak, postoje neki obavezni elementi (informacije o času) koje svaka pisana priprema treba da sadrži. Ti elementi su sledeći:
 * razred
 * nastavna jedinica i redni broj
 * tip časa
@@ -10,7 +10,7 @@ Pisane pripreme su obaveze za svakog nastavnika iz bilo kog predmeta, pa tako i 
 Primer:
 Cas _Kosarke_ (**nastavna oblast**) _u 7. razredu_ (**razred**) bice _obucavanje _(**tip casa**) ucenika da izvedu _dvokorak _(**nastavna jedinica / tema**).
 _Ocekujemo da ce na kraju casa_ (**ishodi**) ucenik biti u stanju da pravilno izvede dvokorak.
-Radicemo _frontalno _(**oblik rada**) i koristicemo _verbalnu metodu, analiticku i sinteticku metodu demonstrtacije_ (**nastavne metode**).
+Radicemo _frontalno i grupno_ (**oblik rada**) i koristicemo _verbalnu metodu, analiticku i sinteticku metodu demonstrtacije_ (**nastavne metode**).
 Koristicemo _koseve i kosarkaske lopte i cunjeve_ (**Nastavna sredstva / rekviziti**).
 _Napomena_: Ucenici trebaju da imaju sto veci broj pokusaja, koristiti sve raspolozive koseve i po 2 lopte na jednom kosu. (**napomena**).
 
