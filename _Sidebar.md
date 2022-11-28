@@ -9,4 +9,5 @@
 * [Pomocne metode](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Pomocne-Metode)
 * [Globalni godisnji plan](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Globalni-Godisnji-Plan)
 * [Mesecni operativni plan](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Mesecni-Operativni-Plan)
+* [Pojedinacna priprema za cas](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Pojedinacna-Priprema-Za-Cas)
 * [Recnik](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Recnik)
