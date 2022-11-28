@@ -48,8 +48,18 @@ Napraviti aplikaciju koja ce profesorima fizickog vaspitanja omoguciti brzu i la
 * Napraviti dashboard za aplikacije koje ce se kasnije dodavati i za literaturu, zanivljivosti, primere dobre prakse i propise
 
 **Strucni saradnici**
-Za potrebe popunjavanja aplikacije potrebno je pronaci dokazane kolege koje ce, svako u svojoj oblasti, dati primere planova (sabloni) i nadgledati/odobravati dodavanje novih vezbi u bazu. Prakticno, svaki korisnik ce moci da dodaje vezbe koje ce biti dostupne samo njemu, a ako administrator konkretne nastavne oblasti dozvoli, vezba se moze objaviti, cime postaje dostupna ostalim kolegama za koriscenje.
+Za potrebe popunjavanja aplikacije potrebno je pronaci dokazane kolege koje ce, svako u svojoj oblasti, dati primere planova (sabloni) i nadgledati/odobravati dodavanje novih vezbi u bazu. Prakticno, svaki korisnik ce moci da dodaje vezbe koje ce biti dostupne samo njemu, a ako administrator konkretne nastavne oblasti dozvoli, vezba se moze objaviti, cime postaje dostupna ostalim kolegama za koriscenje. Predlog strucnih saradnika:
+Obavezni sadrzaji:
+* Rukomet - Manisa Vukmirovic
+* Odbojka - XX
+* Kosarka - Branko Karalejic
+* Atletika - Milan Stosic
+* Gimnastika - XX
 
+Izborni sadrzaji:
+* Jadzent - Rade Kraljevic
+* Skijanje - Miroslav Markovic
+* Plivanje - XX
 
 **Licni podaci**
 Registrovani korisnici ce imati mogucnost da popune svoj profil podacima koji nisu bili trazeni prilikom registracije. Svaki korisnik koji ima popunjen profil moci ce da besplatno skida sadrzaje sa aplikacije. Ostaje otvoreno pitanje JMBG-a (da li prikupljati te podatke, odnosno pod kojim uslovima).
