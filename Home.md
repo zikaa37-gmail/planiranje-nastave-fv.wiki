@@ -35,10 +35,10 @@ Pitanja na koje treba da se odgovori pre pokretanja projekta:
 * Nivoi pristupa?
 
 
-Cilj projekta
+**Cilj projekta**
 Napraviti aplikaciju koja ce profesorima fizickog vaspitanja omoguciti brzu i laku pripremu za cas. Aplikacija treba da bude lako dostupna i po mogucnosti besplatna.
 
-Zadaci
+**Zadaci**
 * Napraviti bazu korisnika (registracija korisnika) 
 * Omoguciti izmenu zaboravljene lozinke
 * Omoguciti im koriscenje aplikacije sa predefinisanim vezbama i sablonima
@@ -46,3 +46,14 @@ Zadaci
 * Napraviti CRUD za vezbe koje ce moci da dodaju ulogovani korisnici (draft) i administratori (publish)
 * Napraviti sablone (vec gotove predloge planova) koje ce moci da menjaju ulogovani korisnici (draft) i dodaju administratori (publish)
 * Napraviti dashboard za aplikacije koje ce se kasnije dodavati i za literaturu, zanivljivosti, primere dobre prakse i propise
+
+**Strucni saradnici**
+Za potrebe popunjavanja aplikacije potrebno je pronaci dokazane kolege koje ce, svako u svojoj oblasti, dati primere planova (sabloni) i nadgledati/odobravati dodavanje novih vezbi u bazu. Prakticno, svaki korisnik ce moci da dodaje vezbe koje ce biti dostupne samo njemu, a ako administrator konkretne nastavne oblasti dozvoli, vezba se moze objaviti, cime postaje dostupna ostalim kolegama za koriscenje.
+
+
+**Licni podaci**
+Registrovani korisnici ce imati mogucnost da popune svoj profil podacima koji nisu bili trazeni prilikom registracije. Svaki korisnik koji ima popunjen profil moci ce da besplatno skida sadrzaje sa aplikacije. Ostaje otvoreno pitanje JMBG-a (da li prikupljati te podatke, odnosno pod kojim uslovima).
+
+**Besplatni sadrzaji**
+Na dashboard-u treba da postoji prostor (link) koji ce ulogovanim korisnicima sa popunjenim profilom omoguciti da otvore besplatno dostupne sadrzaje u pdf formatu. Pre toga treba dobiti potpisanu pisanu saglasnost od autora
+
