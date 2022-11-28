@@ -1,4 +1,5 @@
 **Mesecni operativni plan**
+```javascript
 export interface MonthlyOperationalPlan {
   id: string | number;
   grade: string;
@@ -12,6 +13,7 @@ export interface MonthlyOperationalPlan {
   interdisciplinaryConnection: InterdisciplinaryConnection[];
   comment: string;
 }
+```
 
 **Plan pojedinacnog casa**
 export interface Unit {
