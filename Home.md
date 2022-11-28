@@ -10,7 +10,7 @@ Tehnicki tim cine:
 * Stefan Kraljevic (BE)
 * Igor Zivanovic (FE)
 * XX (QA)
-* CI/CD (postavljanje na server)
+* XX CI/CD (postavljanje na server)
 
 Ostali ucesnici u projektu:
 * Rade Kraljevic (predstavnik Udruzenja Palilule - posrednik)
