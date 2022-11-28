@@ -7,4 +7,6 @@
 * [Dizajn](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Dizajn)
 * [Modeli](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Modeli)
 * [Pomocne metode](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Pomocne-Metode)
-* [Recniik](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Recnik)
+* [Mesecni operativni plan](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Mesecni-Operativni-Plan)
+* [Globalni godisnji plan](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Globalni-Godisnji-Plan)
+* [Recnik](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Recnik)
