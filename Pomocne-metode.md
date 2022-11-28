@@ -12,7 +12,7 @@ getSubjects(): Subject[] {
   }
 ```
 
-** Tip casa**
+**Tip casa**
 ```javascript
   getAreaTypes(): CodeName[] { //SubjectType
     return [
