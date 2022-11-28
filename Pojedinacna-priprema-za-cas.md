@@ -1,0 +1,8 @@
+Pisane pripreme su obaveze za svakog nastavnika iz bilo kog predmeta, pa tako i za nastavnike fizičkog i zdravstvenog vaspitanja. One se pišu u relativno slobodnoj formi, a kada se kaže u relativno slobodnoj formi, pre svega, misli se na to da ne po- stoji propisan obrazac za izradu ovih priprema. Ipak, postoje neki obavezni elementi (informacije o času) koje svaka pisana priprema treba da sadrži. Ti elementi su sledeći:
+•	razred
+•	nastavna jedinica i redni broj
+•	tip časa
+•	ciljevi i ishodi časa
+•	oblici rada
+•	metode rada
+•	napomena
