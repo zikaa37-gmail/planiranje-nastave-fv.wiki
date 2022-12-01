@@ -1,9 +1,9 @@
 Dokumentacija za program Planiranje nastave fizickog vaspitanja
 
 Sadrzaj
-# [Cilj Projekta](#section-cilj)
-# [Zadaci](#section-zadaci)
-#[Strucni saradnici](#section-saradnici)
+## [Cilj Projekta](#section-cilj)
+## [Zadaci](#section-zadaci)
+## [Strucni saradnici](#section-saradnici)
 
 Aplikacija sadrzi: 
 * Frontend deo (Angular 14+, web/mobile), 
