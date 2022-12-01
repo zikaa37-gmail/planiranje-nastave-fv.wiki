@@ -1,7 +1,7 @@
 Dokumentacija za program Planiranje nastave fizickog vaspitanja
 
 Sadrzaj
-[Zadaci](#section-zadaci)
+#[Zadaci](#section-zadaci)
 
 Aplikacija sadrzi: 
 * Frontend deo (Angular 14+, web/mobile), 
