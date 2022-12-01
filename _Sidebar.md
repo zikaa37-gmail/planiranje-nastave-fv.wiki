@@ -1,5 +1,5 @@
 **Opste informacije**
-* [Pocetna strana](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Dokumentacija)
+* [Pocetna strana](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Pocetna-Strana)
 
 **Tehnicka dokumentacija**
 * [Frontend](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Frontend-dokumentacija)
