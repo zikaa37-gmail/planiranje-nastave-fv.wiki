@@ -103,10 +103,10 @@ tbd
 
 <a id="section-odrzavanje"></a>
 # Odrzavanje
-##Postavljanje aplikacije
+## Postavljanje aplikacije
 tbd
 
-##Azuriranje aplikacije
+## Azuriranje aplikacije
 tbd
 
 <a id="section-uredjaji"></a>
@@ -125,4 +125,4 @@ tbd
 # Nivoi pristupa
 User management ce se koristiti za sve aplikacije. Jedan korsnik ce imati odredjena prava za svaku aplikaciju koja bude na portalu. To prakticno znaci da ce jedan korisnik biti administrator za jednu aplikaciju, a 'samo' korisnik za neku drugu aplikaciju. Nivo pristupa dolazice preko tokena koji ce generisati BE deo aplikacije, tako da korisnike necemo opterecivati suvisnim detaljima.
 
-####[Idi na vrh strane](#section-vrh)
+#### [Idi na vrh strane](#section-vrh)
