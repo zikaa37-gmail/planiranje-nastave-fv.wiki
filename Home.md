@@ -1,30 +1,44 @@
 Dokumentacija za program Planiranje nastave fizickog vaspitanja
 
 **Sadrzaj**
+* #### [Ucesnici projekta](#section-ucesnici)
+* #### [Otvorena pitanja](#section-pitanja)
 * #### [Cilj Projekta](#section-cilj)
 * #### [Zadaci](#section-zadaci)
 * #### [Strucni saradnici](#section-saradnici)
 
+* #### [Otvorena pitanja](#section-pitanja)
+* #### [Otvorena pitanja](#section-pitanja)
+* #### [Otvorena pitanja](#section-pitanja)
+* #### [Otvorena pitanja](#section-pitanja)
+* #### [Otvorena pitanja](#section-pitanja)
+* #### [Otvorena pitanja](#section-pitanja)
+* #### [Otvorena pitanja](#section-pitanja)
+* #### [Otvorena pitanja](#section-pitanja)
 
-Aplikacija sadrzi: 
+Aplikacija sadrzi 
 * Frontend deo (Angular 14+, web/mobile), 
 * Backend (.NET / .NET Core)
 * Baza (Postgres/SQL)
 * Dizajn [Figma](https://www.figma.com/file/xsylKDPrSBDOQEWBHznOtM/Untitled?node-id=0%3A1&t=eTfwhR055hdRtpXm-0)
 
-Tehnicki tim cine:
+<a id="section-ucesnici"></a>
+# Ucesnici projekta
+## Tehnicki tim
 * Stefan Kraljevic (BE)
 * Igor Zivanovic (FE)
 * XX (QA)
 * XX CI/CD (postavljanje na server)
 
-Ostali ucesnici u projektu:
+## Ostali ucesnici u projektu
 * Rade Kraljevic (predstavnik Udruzenja Palilule - posrednik)
 * Miroslav Markovic (predstavnik ZUOV-a - klijent)
 
 Dokumentaciju u vezi zahteva koje aplikacija mora da ispuni pise narucilac posla (Udruzenje).
 Tehnicku dokumentaciju vode zasebno izvrsioci posla.
 
+<a id="section-pitanja"></a>
+# Otvorena pitanja
 Pitanja na koje treba da se odgovori pre pokretanja projekta:
 
 * Koji su kljucni pokazatelji uspeha (KPI) i definicija zavrsenog zahteva (DoD)?
@@ -69,27 +83,35 @@ Izborni sadrzaji:
 * Skijanje - Miroslav Markovic
 * Plivanje - XX
 
+<a id="section-licni-podaci"></a>
 **Licni podaci**
 Registrovani korisnici ce imati mogucnost da popune svoj profil podacima koji nisu bili trazeni prilikom registracije. Svaki korisnik koji ima popunjen profil moci ce da besplatno skida sadrzaje sa aplikacije. Ostaje otvoreno pitanje JMBG-a (da li prikupljati te podatke, odnosno pod kojim uslovima).
 
+<a id="section-besplatno"></a>
 **Besplatni sadrzaji**
 Na dashboard-u treba da postoji prostor (link) koji ce ulogovanim korisnicima sa popunjenim profilom omoguciti da otvore besplatno dostupne sadrzaje u pdf formatu. Pre toga treba dobiti potpisanu pisanu saglasnost od autora
 
+<a id="section-korisnici"></a>
 **Korisnici**
 tbd
 
+<a id="section-odrzavanje"></a>
 **Postavljanje i azuriranje aplikacije**
 tbd
 
+<a id="section-uredjaji"></a>
 **Uredjaji na kojima ce moci da se koristi aplikacija**
 tbd
 
+<a id="section-komunikacija"></a>
 **Komunikacija u timu i komunikacija sa korisnicima**
 tbd
 
+<a id="section-obuka"></a>
 **Obuka korisnika**
 tbd
 
+<a id="section-pristup"></a>
 **Nivoi pristupa**
 User management ce se koristiti za sve aplikacije. Jedan korsnik ce imati odredjena prava za svaku aplikaciju koja bude na portalu. To prakticno znaci da ce jedan korisnik biti administrator za jednu aplikaciju, a 'samo' korisnik za neku drugu aplikaciju. Nivo pristupa dolazice preko tokena koji ce generisati BE deo aplikacije, tako da korisnike necemo opterecivati suvisnim detaljima.
 
