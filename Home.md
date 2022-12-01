@@ -1,7 +1,7 @@
 Dokumentacija za program Planiranje nastave fizickog vaspitanja
 
 **Sadrzaj**
-* #### [Ucesnici projekta](#section-ucesnici) | #### [Otvorena pitanja](#section-pitanja) | #### [Cilj Projekta](#section-cilj)
+ #### [Ucesnici projekta](#section-ucesnici) | #### [Otvorena pitanja](#section-pitanja) | #### [Cilj Projekta](#section-cilj)
 * #### [Zadaci](#section-zadaci)
 * #### [Strucni saradnici](#section-saradnici)
 * #### [Licni podaci](#section-licni-podaci)
