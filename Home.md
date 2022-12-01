@@ -1,5 +1,8 @@
 Dokumentacija za program Planiranje nastave fizickog vaspitanja
 
+Sadrzaj
+[Zadaci](#section-zadaci)
+
 Aplikacija sadrzi: 
 * Frontend deo (Angular 14+, web/mobile), 
 * Backend (.NET / .NET Core)
@@ -38,6 +41,7 @@ Pitanja na koje treba da se odgovori pre pokretanja projekta:
 **Cilj projekta**
 Napraviti aplikaciju koja ce profesorima fizickog vaspitanja omoguciti brzu i laku pripremu za cas. Aplikacija treba da bude lako dostupna i po mogucnosti besplatna.
 
+# [Heading Link](#section-zadaci)
 **Zadaci**
 * Napraviti bazu korisnika (registracija korisnika) 
 * Omoguciti izmenu zaboravljene lozinke
