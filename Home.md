@@ -41,7 +41,7 @@ Pitanja na koje treba da se odgovori pre pokretanja projekta:
 * Nivoi pristupa?
 
 <a id="section-cilj"></a>
-**Cilj projekta**
+# **Cilj projekta**
 Napraviti aplikaciju koja ce profesorima fizickog vaspitanja omoguciti brzu i laku pripremu za cas. Aplikacija treba da bude lako dostupna i po mogucnosti besplatna.
 
 <a id="section-zadaci"></a>
