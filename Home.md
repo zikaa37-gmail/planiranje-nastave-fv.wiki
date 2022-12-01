@@ -7,14 +7,14 @@ Dokumentacija za program Planiranje nastave fizickog vaspitanja
 * #### [Zadaci](#section-zadaci)
 * #### [Strucni saradnici](#section-saradnici)
 
-* #### [Otvorena pitanja](#section-pitanja)
-* #### [Otvorena pitanja](#section-pitanja)
-* #### [Otvorena pitanja](#section-pitanja)
-* #### [Otvorena pitanja](#section-pitanja)
-* #### [Otvorena pitanja](#section-pitanja)
-* #### [Otvorena pitanja](#section-pitanja)
-* #### [Otvorena pitanja](#section-pitanja)
-* #### [Otvorena pitanja](#section-pitanja)
+* #### [Licni podaci](#section-podaci)
+* #### [Besplatni sadrzaji](#section-besplatno)
+* #### [Korisnici ](#section-korisnici)
+* #### [Odrzavanje](#section-odrzavanje)
+* #### [Uredjaji](#section-uredjaji)
+* #### [Komunikacija](#section-komunikacija)
+* #### [Obuka](#section-obuka)
+* #### [Nivoi pristupa](#section-pristup)
 
 Aplikacija sadrzi 
 * Frontend deo (Angular 14+, web/mobile), 
