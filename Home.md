@@ -1,7 +1,9 @@
 Dokumentacija za program Planiranje nastave fizickog vaspitanja
 
 Sadrzaj
-#[Zadaci](#section-zadaci)
+# [Cilj Projekta](#section-cilj)
+# [Zadaci](#section-zadaci)
+#[Strucni saradnici](#section-saradnici)
 
 Aplikacija sadrzi: 
 * Frontend deo (Angular 14+, web/mobile), 
@@ -37,11 +39,10 @@ Pitanja na koje treba da se odgovori pre pokretanja projekta:
 * Komunikacija sa korisnicima, tehnicka podrska?
 * Nivoi pristupa?
 
-
+<a id="section-cilj"></a>
 **Cilj projekta**
 Napraviti aplikaciju koja ce profesorima fizickog vaspitanja omoguciti brzu i laku pripremu za cas. Aplikacija treba da bude lako dostupna i po mogucnosti besplatna.
 
-# [Heading Link](#section-zadaci)
 <a id="section-zadaci"></a>
 **Zadaci**
 * Napraviti bazu korisnika (registracija korisnika) 
@@ -52,6 +53,7 @@ Napraviti aplikaciju koja ce profesorima fizickog vaspitanja omoguciti brzu i la
 * Napraviti sablone (vec gotove predloge planova) koje ce moci da menjaju ulogovani korisnici (draft) i dodaju administratori (publish)
 * Napraviti dashboard za aplikacije koje ce se kasnije dodavati i za literaturu, zanivljivosti, primere dobre prakse i propise
 
+<a id="section-saradnici"></a>
 **Strucni saradnici**
 Za potrebe popunjavanja aplikacije potrebno je pronaci dokazane kolege koje ce, svako u svojoj oblasti, dati primere planova (sabloni) i nadgledati/odobravati dodavanje novih vezbi u bazu. Prakticno, svaki korisnik ce moci da dodaje vezbe koje ce biti dostupne samo njemu, a ako administrator konkretne nastavne oblasti dozvoli, vezba se moze objaviti, cime postaje dostupna ostalim kolegama za koriscenje. Predlog strucnih saradnika:
 Obavezni sadrzaji:
