@@ -1,6 +1,10 @@
 Dokumentacija za program Planiranje nastave fizickog vaspitanja
 
+***
+
+
 **Sadrzaj**
+#### [Opste informacije] (#section-info)
 #### [Ucesnici projekta](#section-ucesnici)  
 #### [Otvorena pitanja](#section-pitanja) 
 #### [Cilj Projekta](#section-cilj)
@@ -15,6 +19,9 @@ Dokumentacija za program Planiranje nastave fizickog vaspitanja
 #### [Obuka](#section-obuka)
 #### [Nivoi pristupa](#section-pristup)
 
+***
+
+<a id="section-info"></a>
 Aplikacija sadrzi 
 * Frontend deo (Angular 14+, web/mobile), 
 * Backend (.NET / .NET Core)
