@@ -42,6 +42,7 @@ Pitanja na koje treba da se odgovori pre pokretanja projekta:
 Napraviti aplikaciju koja ce profesorima fizickog vaspitanja omoguciti brzu i laku pripremu za cas. Aplikacija treba da bude lako dostupna i po mogucnosti besplatna.
 
 # [Heading Link](#section-zadaci)
+<a id="section-zadaci"></a>
 **Zadaci**
 * Napraviti bazu korisnika (registracija korisnika) 
 * Omoguciti izmenu zaboravljene lozinke
