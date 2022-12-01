@@ -1,5 +1,5 @@
 Dokumentacija za program Planiranje nastave fizickog vaspitanja
-
+<a id="section-vrh"></a>
 ***
 
 
@@ -22,7 +22,7 @@ Dokumentacija za program Planiranje nastave fizickog vaspitanja
 ***
 
 <a id="section-info"></a>
-Aplikacija
+# Aplikacija
 * Frontend deo (Angular 14+, web/mobile), 
 * Backend (.NET / .NET Core)
 * Baza (Postgres/SQL)
@@ -65,7 +65,7 @@ Pitanja na koje treba da se odgovori pre pokretanja projekta:
 Napraviti aplikaciju koja ce profesorima fizickog vaspitanja omoguciti brzu i laku pripremu za cas. Aplikacija treba da bude lako dostupna i po mogucnosti besplatna.
 
 <a id="section-zadaci"></a>
-**Zadaci**
+# Zadaci
 * Napraviti bazu korisnika (registracija korisnika) 
 * Omoguciti izmenu zaboravljene lozinke
 * Omoguciti im koriscenje aplikacije sa predefinisanim vezbama i sablonima
@@ -75,49 +75,54 @@ Napraviti aplikaciju koja ce profesorima fizickog vaspitanja omoguciti brzu i la
 * Napraviti dashboard za aplikacije koje ce se kasnije dodavati i za literaturu, zanivljivosti, primere dobre prakse i propise
 
 <a id="section-saradnici"></a>
-**Strucni saradnici**
+# Strucni saradnici
 Za potrebe popunjavanja aplikacije potrebno je pronaci dokazane kolege koje ce, svako u svojoj oblasti, dati primere planova (sabloni) i nadgledati/odobravati dodavanje novih vezbi u bazu. Prakticno, svaki korisnik ce moci da dodaje vezbe koje ce biti dostupne samo njemu, a ako administrator konkretne nastavne oblasti dozvoli, vezba se moze objaviti, cime postaje dostupna ostalim kolegama za koriscenje. Predlog strucnih saradnika:
-Obavezni sadrzaji:
+### Obavezni sadrzaji:
 * Rukomet - Manisa Vukmirovic
 * Odbojka - XX
 * Kosarka - Branko Karalejic
 * Atletika - Milan Stosic
 * Gimnastika - XX
 
-Izborni sadrzaji:
+### Izborni sadrzaji:
 * Jadzent - Rade Kraljevic
 * Skijanje - Miroslav Markovic
 * Plivanje - XX
 
 <a id="section-licni-podaci"></a>
-**Licni podaci**
+# Licni podaci
 Registrovani korisnici ce imati mogucnost da popune svoj profil podacima koji nisu bili trazeni prilikom registracije. Svaki korisnik koji ima popunjen profil moci ce da besplatno skida sadrzaje sa aplikacije. Ostaje otvoreno pitanje JMBG-a (da li prikupljati te podatke, odnosno pod kojim uslovima).
 
 <a id="section-besplatno"></a>
-**Besplatni sadrzaji**
+# Besplatni sadrzaji
 Na dashboard-u treba da postoji prostor (link) koji ce ulogovanim korisnicima sa popunjenim profilom omoguciti da otvore besplatno dostupne sadrzaje u pdf formatu. Pre toga treba dobiti potpisanu pisanu saglasnost od autora
 
 <a id="section-korisnici"></a>
-**Korisnici**
+# Korisnici
 tbd
 
 <a id="section-odrzavanje"></a>
-**Postavljanje i azuriranje aplikacije**
+# Odrzavanje
+##Postavljanje aplikacije
+tbd
+
+##Azuriranje aplikacije
 tbd
 
 <a id="section-uredjaji"></a>
-**Uredjaji na kojima ce moci da se koristi aplikacija**
+# Uredjaji na kojima ce moci da se koristi aplikacija
 tbd
 
 <a id="section-komunikacija"></a>
-**Komunikacija u timu i komunikacija sa korisnicima**
+# Komunikacija u timu i komunikacija sa korisnicima
 tbd
 
 <a id="section-obuka"></a>
-**Obuka korisnika**
+# Obuka korisnika
 tbd
 
 <a id="section-pristup"></a>
-**Nivoi pristupa**
+# Nivoi pristupa
 User management ce se koristiti za sve aplikacije. Jedan korsnik ce imati odredjena prava za svaku aplikaciju koja bude na portalu. To prakticno znaci da ce jedan korisnik biti administrator za jednu aplikaciju, a 'samo' korisnik za neku drugu aplikaciju. Nivo pristupa dolazice preko tokena koji ce generisati BE deo aplikacije, tako da korisnike necemo opterecivati suvisnim detaljima.
 
+####[Idi na vrh strane](#section-vrh)
