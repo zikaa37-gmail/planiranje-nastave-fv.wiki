@@ -12,7 +12,7 @@ export interface User {
   association?: string;
   imageUrl?: string;
   addresses?: Address[];
-  schoolList?: string[] | number[];
+  schools?: string[] | number[];
   active?: boolean;
 }
 ```
