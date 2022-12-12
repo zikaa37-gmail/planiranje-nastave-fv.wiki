@@ -1,6 +1,6 @@
-Autentikacija (ko je korisnik) se vrsi na standardan nacin koriscenjem kombinacije korisnickog imena (email-a) i lozinke.
+Autentifikacija (ko je korisnik) se vrsi na standardan nacin koriscenjem kombinacije korisnickog imena (email-a) i lozinke.
 
-Model za autentikaciju
+Model za autentifikaciju
 ```javascript
 export interface Login {
 username: string;
