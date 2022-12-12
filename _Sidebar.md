@@ -6,6 +6,7 @@
 * [Backend](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Backend-dokumentacija)
 * [Dizajn](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Dizajn)
 * [Modeli](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Modeli)
+* [Autentikacija i autorizacija](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Autentikacija-I-Autentikacija)
 * [Pomocne metode](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Pomocne-Metode)
 * [Globalni godisnji plan](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Globalni-Godisnji-Plan)
 * [Mesecni operativni plan](https://github.com/zikaa37-gmail/planiranje-nastave-fv/wiki/Mesecni-Operativni-Plan)
