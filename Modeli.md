@@ -113,7 +113,7 @@ export interface Exercise {
   description: string;
   subject: CodeName;
   section: CodeName;
-  images?: Image[];
+  images?: File[];
   active: boolean;
 }
 ```
