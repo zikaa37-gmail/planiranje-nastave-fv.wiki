@@ -111,10 +111,10 @@ export interface Exercise {
   id?: string | number;
   name: string;
   description: string;
-  subject: CodeName;
-  section: CodeName;
+  subjectId: number;
+  sectionId: number;
   images?: File[];
-  active: boolean;
+  status: string; // inactive, pending, active
 }
 ```
 
