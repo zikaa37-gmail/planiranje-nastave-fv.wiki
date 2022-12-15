@@ -111,7 +111,8 @@ export interface Exercise {
   id?: string | number;
   name: string;
   description: string;
-  section: Section;
+  subject: CodeName;
+  section: CodeName;
   images?: Image[];
   active: boolean;
 }
